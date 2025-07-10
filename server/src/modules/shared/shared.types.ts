@@ -17,3 +17,8 @@ export interface PaginatedResponse<T> {
   data: T[];
   links: { next?: string };
 }
+
+export interface FinalResponse{
+    name: string,
+    shifts: number
+}
